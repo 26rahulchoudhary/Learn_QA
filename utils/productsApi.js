@@ -3,6 +3,7 @@ const BASE_URL = process.env.API_BASE_URL;
 if (!BASE_URL) {
   throw new Error('API_BASE_URL is not configured in .env');
 }
+
 class ProductsAPI {
   constructor(request) {
     this.request = request;
